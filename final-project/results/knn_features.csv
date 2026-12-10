@@ -1,0 +1,3 @@
+dataset,"kNN-5, ImageNet features, %","kNN-5, random-init features, %","ImageNet gain, п.п."
+CIFAR-10,69.65,25.4,44.25
+PathMNIST,85.1,71.25,13.85

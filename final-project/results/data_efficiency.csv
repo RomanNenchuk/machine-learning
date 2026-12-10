@@ -1,0 +1,7 @@
+dataset,finetune fraction,"finetune acc, %",scratch needs,data multiplier
+cifar10,1%,80.19,46.0%,46.0×
+cifar10,10%,89.97,> 100%,> 10×
+cifar10,50%,94.03,> 100%,> 2×
+cifar10,100%,95.27,> 100%,> 1×
+pathmnist,10%,91.67,> 100%,> 10×
+pathmnist,100%,92.1,> 100%,> 1×

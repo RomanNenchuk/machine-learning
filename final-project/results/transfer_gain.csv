@@ -1,0 +1,7 @@
+dataset,fraction,scratch,frozen,finetune,"gain finetune−scratch, п.п."
+cifar10,1%,42.75,76.4,80.19,37.44
+cifar10,10%,66.0,82.26,89.97,23.97
+cifar10,50%,80.97,84.66,94.03,13.06
+cifar10,100%,84.85,85.31,95.27,10.42
+pathmnist,10%,78.54,81.3,91.67,13.13
+pathmnist,100%,83.29,83.31,92.1,8.81
